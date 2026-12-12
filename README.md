@@ -1,3 +1,5 @@
+<img src="assets/grapefruit-graphics-icon.png" alt="Grapefruit Graphics" width="88" align="right">
+
 # Grapefruit Graphics Releases
 
 Public installer downloads for **Grapefruit Graphics** — live on-air graphics
